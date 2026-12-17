@@ -1,0 +1,17 @@
+<resources>
+    <style name="ThemeOverlay.ReadingDay.Warm" parent="">
+        <item name="colorPrimary">#F0A983</item>
+        <item name="colorOnPrimary">#4A200C</item>
+        <item name="colorSecondaryContainer">#5C3A28</item>
+        <item name="colorOnSecondaryContainer">#FFDCC9</item>
+        <item name="android:colorBackground">#1F1915</item>
+        <item name="colorSurface">#1F1915</item>
+        <item name="colorSurfaceContainerLow">#2A221D</item>
+        <item name="colorSurfaceContainerHigh">#352B25</item>
+        <item name="colorOnSurface">#F3E6DC</item>
+        <item name="colorOnSurfaceVariant">#D3BFB2</item>
+        <item name="colorOutline">#9C877A</item>
+        <item name="colorOutlineVariant">#4A3D35</item>
+        <item name="android:windowBackground">?android:attr/colorBackground</item>
+    </style>
+</resources>
