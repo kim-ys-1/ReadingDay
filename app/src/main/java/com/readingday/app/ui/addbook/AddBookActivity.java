@@ -4,16 +4,28 @@ import android.os.Bundle;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import com.readingday.app.ui.BaseActivity;
 
 import com.readingday.app.R;
 import com.readingday.app.data.repository.BookRepository;
 
-public class AddBookActivity extends AppCompatActivity {
+public class AddBookActivity extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_add_book);
+        findViewById(R.id.backButton).setOnClickListener(v -> finish());
+        // 상태바, 내비게이션바, 키보드 높이만큼 안쪽 여백
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.addRoot), (v, insets) -> {
+            Insets area = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                    | WindowInsetsCompat.Type.ime());
+            v.setPadding(area.left, area.top, area.right, area.bottom);
+            return insets;
+        });
 
         BookRepository repository = new BookRepository(getApplicationContext());
         EditText title = findViewById(R.id.titleInput);

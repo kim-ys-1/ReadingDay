@@ -6,7 +6,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AlertDialog;
-import androidx.appcompat.app.AppCompatActivity;
+import com.readingday.app.ui.BaseActivity;
 
 import com.readingday.app.R;
 import com.readingday.app.data.local.Book;
@@ -19,7 +19,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-public class BookDetailActivity extends AppCompatActivity {
+public class BookDetailActivity extends BaseActivity {
     public static final String EXTRA_BOOK_ID = "bookId";
 
     private Book book;
@@ -45,6 +45,8 @@ public class BookDetailActivity extends AppCompatActivity {
             records = value;
             render();
         });
+
+        findViewById(R.id.backButton).setOnClickListener(v -> finish());
 
         EditText input = findViewById(R.id.pageInput);
         // 읽은 만큼 더하기

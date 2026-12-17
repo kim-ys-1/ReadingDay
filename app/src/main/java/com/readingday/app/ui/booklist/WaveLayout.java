@@ -23,8 +23,8 @@ public class WaveLayout extends FrameLayout {
         super(context, attrs);
         setWillNotDraw(false);
         paint.setColor(MaterialColors.getColor(this,
-                com.google.android.material.R.attr.colorOnSurface));
-        paint.setAlpha(30);
+                androidx.appcompat.R.attr.colorPrimary));
+        paint.setAlpha(45);
         animator.setDuration(3000);
         animator.setRepeatCount(ValueAnimator.INFINITE);
         animator.setInterpolator(new LinearInterpolator());

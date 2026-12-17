@@ -23,6 +23,7 @@
         </activity>
         <activity android:name=".ui.addbook.AddBookActivity" />
         <activity android:name=".ui.bookdetail.BookDetailActivity" />
+        <activity android:name=".ui.settings.SettingsActivity" />
     </application>
 
 </manifest>
